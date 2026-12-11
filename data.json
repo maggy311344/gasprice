@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-10 20:15:49 (Hobart Time)",
+  "last_updated": "2026-12-11 21:48:32 (Hobart Time)",
   "evaluation": {
-    "oil_status": "**United Lutana**（Postcode 7009）目前 U91 現價為 **194.9 c/L**。以澳幣計價之原油進口成本回落 5.49%，短期內暴漲風險低。",
-    "score": 48,
-    "recommendation": "📉 成本回落 (United Lutana 194.9c / 澳幣原油成本跌 5.49%)",
+    "oil_status": "**United Lutana**（Postcode 7009）目前 U91 現價為 **196.9 c/L**。以澳幣計價之原油進口成本回落 8.62%，短期內暴漲風險低。",
+    "score": 45,
+    "recommendation": "📉 成本回落 (United Lutana 196.9c / 澳幣原油成本跌 8.62%)",
     "banner_color": "var(--accent-blue)"
   },
   "metrics": {
-    "oil_price": 89.46,
-    "oil_change": -6.16,
-    "fx_change": -0.71,
-    "cycle_text": "📍 United Lutana (194.9c)"
+    "oil_price": 83.68,
+    "oil_change": -9.96,
+    "fx_change": -1.47,
+    "cycle_text": "📍 United Lutana (196.9c)"
   },
   "chart_data": {
     "labels": [
@@ -24,34 +24,34 @@
       "Day 14"
     ],
     "retail_prices": [
+      196.9,
+      195.9,
       194.9,
       193.9,
+      193.9,
       192.9,
-      191.9,
-      191.9,
-      190.9,
-      190.9,
-      189.9
+      192.9,
+      191.9
     ],
     "oil_costs": [
-      136.0,
-      135.3,
-      134.5,
-      133.7,
-      132.9,
-      132.1,
-      131.3,
-      130.5
+      128.0,
+      126.8,
+      125.5,
+      124.3,
+      123.1,
+      121.8,
+      120.6,
+      119.4
     ],
     "scores": [
+      45,
+      46,
       48,
       49,
+      49,
       51,
-      52,
-      52,
-      54,
-      54,
-      55
+      51,
+      52
     ]
   }
 }
